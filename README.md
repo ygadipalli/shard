@@ -2,7 +2,7 @@
 
 let’s optimize your life.
 
-shard watches 45 minutes of your work on your mac, shows what your switching costs you, then fixes your mac in 10 seconds: your apps opened, side by side, for each thing you actually work on.
+shard watches 20 minutes of your work on your mac, shows what your switching costs you, then fixes your mac in 10 seconds: your apps opened, side by side, for each thing you actually work on.
 
 **[tryshard.vercel.app](https://tryshard.vercel.app)**
 
