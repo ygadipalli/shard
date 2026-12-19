@@ -2,7 +2,7 @@
 
 let’s optimize your life.
 
-shard watches 20 minutes of your work on your mac, shows what your switching costs you, then fixes your mac in 10 seconds: your apps opened, side by side, for each thing you actually work on.
+shard watches 20 minutes of your work on your mac and learns your tasks. pick the one you're working on, and everything you need for it opens, already set up: its apps and sites, side by side, with everything else out of the way. your tasks are saved, so next time it's one click.
 
 **[tryshard.vercel.app](https://tryshard.vercel.app)**
 
@@ -22,7 +22,7 @@ mac only, macos 13 or later.
 
 ## what it costs
 
-your numbers are free. the fix is $3 for a day, after you've seen them.
+your numbers and your card are free. your tasks and their setups are $3 for a day's worth, after you've seen your numbers.
 
 ## privacy
 
