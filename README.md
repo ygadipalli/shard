@@ -2,7 +2,7 @@
 
 let’s optimize your life.
 
-shard watches an hour of your work on your mac, shows what your switching costs you, then fixes your mac in 10 seconds: your apps opened, side by side, for each thing you actually work on.
+shard watches 45 minutes of your work on your mac, shows what your switching costs you, then fixes your mac in 10 seconds: your apps opened, side by side, for each thing you actually work on.
 
 **[tryshard.vercel.app](https://tryshard.vercel.app)**
 
@@ -26,7 +26,7 @@ your numbers are free. the fix is $3 for a day, after you've seen them.
 
 ## privacy
 
-shard counts switches, keys and clicks, and keeps app names. it never records what you type, your screen, or what's in your messages, mail or documents. your day stays on your mac.
+shard counts switches, keys and clicks, and keeps app names. your share card shows websites only as a kind, like "design tools". it never records what you type, your screen, or what's in your messages, mail or documents. your day stays on your mac.
 
 [the full privacy policy](https://tryshard.vercel.app/privacy)
 
