@@ -1,6 +1,6 @@
 # shard, by monolith
 
-how much of your day is in pieces?
+let’s optimize your life.
 
 shard watches an hour of your work on your mac, shows what your switching costs you, then fixes your mac in 10 seconds: your apps opened, side by side, for each thing you actually work on.
 
@@ -33,3 +33,7 @@ shard counts switches, keys and clicks, and keeps app names. it never records wh
 ## releases
 
 every version is on the [releases page](https://github.com/ygadipalli/shard/releases). the install line always takes the latest one, and checks it against its sha-256 fingerprint before installing.
+
+## who makes it
+
+shard is the personal version of monolith, which builds recorders that learn how work actually gets done. made by [@ygadipalli](https://github.com/ygadipalli). follow along on [x](https://x.com/yashasree125).
